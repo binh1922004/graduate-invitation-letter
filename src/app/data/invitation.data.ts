@@ -13,10 +13,10 @@ export const GRADUATION_INFO: GraduationInfo = {
   universityShort: 'HCMUTE',
   universityFull: 'Trường Đại học Sư phạm Kỹ thuật TP.HCM',
   classYear: 'Niên khóa 2022 – 2026',
-  portraitUrl: '/personal-pic.png',
+  portraitUrl: 'personal-pic.png',
   portraitScale: 1.15, // Tăng/giảm độ phóng to ảnh (VD: 1 = mặc định, 1.25 = phóng to 25%)
   portraitPosition: 'center 20%', // Căn vị trí ảnh trong khung (VD: 'center top', 'center 30%')
-  logoUrl: '/hcmute-logo.png',
+  logoUrl: 'hcmute-logo.png',
   personalLetter: [
     'Cuối cùng cũng đã kết thúc 4 năm đại học với nhiều cảm xúc, hoài bão, ước mơ và cả những kỉ niệm. Giờ đây, cần trưởng thành hơn để tiếp tục trên con đường sự nghiệp dài phía trước.',
     'Mình thật sự rất vui và trân quý nếu được cùng bạn chia sẻ khoảnh khắc ý nghĩa này — dù là gặp nhau trực tiếp tại hội trường hay qua một lời chúc bằng giọng nói mà mình có thể lưu giữ mãi về sau.',

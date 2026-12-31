@@ -1022,7 +1022,7 @@ export class AdminPageComponent implements OnDestroy {
   }
 
   async copyInviteLink(guest: GuestProfile): Promise<void> {
-    const url = `${window.location.origin}/invite/${guest.id}`;
+    const url = new URL(`invite/${guest.id}`, document.baseURI).toString();
     try {
       await navigator.clipboard.writeText(url);
       this.copiedGuestId.set(guest.id);
