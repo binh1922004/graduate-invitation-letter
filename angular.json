@@ -42,7 +42,15 @@
                   "maximumError": "8kB"
                 }
               ],
-              "outputHashing": "all"
+              "outputHashing": "all",
+              "optimization": {
+                "scripts": true,
+                "styles": {
+                  "minify": true,
+                  "inlineCritical": true
+                },
+                "fonts": false
+              }
             },
             "development": {
               "optimization": false,
@@ -62,7 +70,13 @@
               "buildTarget": "graduation-invitation-letter:build:development"
             }
           },
-          "defaultConfiguration": "development"
+          "defaultConfiguration": "development",
+          "options": {
+            "allowedHosts": [
+              "af7a-1-55-44-68.ngrok-free.app",
+              "*"
+            ]
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test"
