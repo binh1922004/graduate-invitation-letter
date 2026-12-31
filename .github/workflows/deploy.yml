@@ -31,7 +31,7 @@ jobs:
         run: npm ci
 
       - name: Build Angular production bundle
-        run: npx ng build --configuration production --base-href /graduate-invitation-letter/
+        run: npx ng build --configuration production --base-href /
 
       - name: Add SPA 404 fallback and .nojekyll
         run: |
