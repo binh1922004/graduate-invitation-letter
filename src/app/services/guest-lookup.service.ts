@@ -93,10 +93,10 @@ export class GuestLookupService {
         }
       }
     } catch {
-      // Fallback gracefully when offline or in unit tests
+      return null;
     }
 
-    return this.resolveById(rawGuestId);
+    return null;
   }
 
   async listGuests(): Promise<GuestProfile[]> {
